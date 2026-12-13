@@ -396,6 +396,26 @@ footer b {
       .about .bio-end { border-top: 1px solid #ddcfbf; padding-top: 26px; font-size: clamp(18px, 1.6vw, 21px); }
       .about em { color: #805e3d; }
     </style>
+    <style>
+      [hidden]{display:none!important}
+      .hero .hero-text{align-self:center}
+      .ending p{line-height:1.65;color:#e8ded3;margin:0 auto 12px}
+      .ending .button{max-width:100%;text-align:center}
+      .step{min-height:70vh;padding:clamp(36px,7vw,88px) 6%;background:#f7f3ed}
+      .step>div{max-width:600px;margin:auto}
+      .step h2{font-size:clamp(31px,4vw,46px);margin:18px 0 26px}
+      .step h2:focus,.plans h2:focus{outline:none}
+      .step .overline{color:#795937}
+      .step form,.options{display:grid;gap:12px}
+      .step input,.options button{font:inherit;font-size:16px;padding:16px;border:1px solid #d3c1ad;background:#fffbf7;color:#292725;text-align:left;width:100%;min-width:0;border-radius:6px}
+      .step input{caret-color:#292725;-webkit-text-fill-color:#292725}
+      .options button{cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+      .options button:after{content:'→'}
+      .options button:hover,.options button[aria-pressed=true]{background:#eee1d2;border-color:#997b58}
+      .back{display:inline-block;margin-top:26px;color:#704f33;padding:8px 0}
+      .step .button{font:inherit;cursor:pointer}
+      .plans .overline{text-transform:uppercase}
+    </style>
   </head>
   <body>
     <div id="app">
@@ -403,23 +423,23 @@ footer b {
         <a class="logo" href="#inicio"
           ><img src="./resources/logo-alp.png" alt="Ana Laura Pizzo — Personal Trainer" style="width:155px;max-height:65px;object-fit:contain" /></a
         >
-        <nav><a href="#sobre">Sobre</a><a href="#planos">Consultorias</a></nav>
+        
       </header>
       <main>
-        <section id="inicio" class="hero">
+        <section data-screen="-1" id="inicio" class="hero">
           <div class="hero-text">
             <span class="overline"
               >PERSONAL TRAINER · TREINAMENTO FEMININO</span
             >
             <h1>Sua melhor versão <br /><em>começa aqui!</em></h1>
             <p>Treinamento feminino para todas as fases da vida. Um planejamento que respeita seu corpo, sua rotina, seus objetivos e o momento que você está vivendo.</p>
-            <a class="button" href="#qualificacao">Descubra como posso te ajudar ↗️</a>
+
           </div>
           <div class="portrait">
             <span>ANA LAURA PIZZO<br />FOTOGRAFIA OFICIAL</span>
           </div>
         </section>
-        <section class="about" id="sobre">
+        <section class="about" data-screen="-1" id="sobre">
           <span class="overline">MOVIMENTO COM PROPÓSITO</span>
           <h2>Prazer, sou Ana Laura Pizzo!</h2>
           <p class="bio-lead"><em>Especialista em treinamento feminino e apaixonada por transformar vidas através do movimento.</em></p>
@@ -437,39 +457,44 @@ footer b {
             ><span>Gestação</span><span>Pós-parto</span>
           </div>
         </section>
-        <section id="qualificacao" class="qualification">
-          <div>
-            <span class="overline">SEU PRÓXIMO PASSO</span>
-            <h2>
-              Vamos encontrar o acompanhamento <em>ideal para seu momento?</em>
-            </h2>
-            <p>Responda duas perguntas e conheça as opções disponíveis.</p>
-          </div>
-          <form id="quiz">
-            <label for="nome">Como podemos te chamar?</label
-            ><input
-              id="nome"
-              required
-              maxlength="60"
-              placeholder="Seu primeiro nome"
-            /><label for="objetivo">Qual é seu principal objetivo?</label
-            ><select id="objetivo" required>
-              <option value="">Selecione uma opção</option>
-              <option>Saúde e qualidade de vida</option>
-              <option>Estética e composição corporal</option>
-              <option>Força e funcionalidade</option>
-              <option>Pré-concepção</option>
-              <option>Gestação</option>
-              <option>Pós-parto</option></select
-            ><button type="submit" class="button gold">
-              Conhecer meus planos ↗
-            </button>
-            <p id="feedback" aria-live="polite"></p>
-          </form>
+        <section class="ending" data-screen="-1" id="proximo">
+          <span class="overline">SEU PRÓXIMO PASSO</span>
+          <h2>Vamos descobrir seu próximo passo?</h2>
+          <p>Responda três perguntas rápidas e conheça as opções de atendimento.</p>
+          <a class="button gold" href="#qualificacao">Descubra como posso te ajudar ↗️</a>
         </section>
-        <section id="planos" class="plans">
-          <span class="overline">FORMAS DE ACOMPANHAMENTO</span>
-          <h2>Um plano para o <em>seu momento.</em></h2>
+        <section class="step" data-screen="0" hidden><div>
+          <span class="overline">1 de 3</span>
+          <h2 tabindex="-1">Antes de começar, como posso chamar você?</h2>
+          <form id="quiz"><label for="nome">Seu primeiro nome</label>
+          <input id="nome" autocomplete="given-name" maxlength="60" required pattern=".*\S.*" placeholder="Digite seu nome">
+          <button class="button" type="submit">Continuar →</button></form>
+          <a class="back" href="#proximo">← Voltar ao site</a>
+        </div></section>
+        <section class="step" data-screen="1" hidden><div>
+          <span class="overline">2 de 3 · Seu objetivo</span>
+          <h2 tabindex="-1">O que você quer conquistar?</h2>
+          <div class="options"><button type="button" data-next="momento" aria-pressed="false">Saúde e qualidade de vida</button>
+<button type="button" data-next="momento" aria-pressed="false">Estética e composição corporal</button>
+<button type="button" data-next="momento" aria-pressed="false">Força e funcionalidade</button>
+<button type="button" data-next="momento" aria-pressed="false">Pré-concepção</button>
+<button type="button" data-next="momento" aria-pressed="false">Gestação</button>
+<button type="button" data-next="momento" aria-pressed="false">Pós-parto</button>
+<button type="button" data-next="momento" aria-pressed="false">Outro objetivo</button></div>
+          <a class="back" href="#qualificacao">← Voltar</a>
+        </div></section>
+        <section class="step" data-screen="2" hidden><div>
+          <span class="overline">3 de 3 · Seu momento</span>
+          <h2 tabindex="-1">Quando você gostaria de começar?</h2>
+          <div class="options"><button type="button" data-next="planos" aria-pressed="false">O quanto antes</button>
+<button type="button" data-next="planos" aria-pressed="false">Nas próximas semanas</button>
+<button type="button" data-next="planos" aria-pressed="false">No próximo mês</button>
+<button type="button" data-next="planos" aria-pressed="false">Ainda estou planejando</button></div>
+          <a class="back" href="#objetivo">← Voltar</a>
+        </div></section>
+        <section id="planos" class="plans" data-screen="3" hidden>
+          <span class="overline" id="welcome">Formas de acompanhamento</span>
+          <h2 tabindex="-1">Um plano para o <em>seu momento.</em></h2>
           <p class="subtitle">Da autonomia à orientação individualizada.</p>
           <div class="cards">
             <article class="card">
@@ -537,11 +562,7 @@ footer b {
               <p>Mais do que realizar exercícios, você terá alguém ao seu lado para te orientar, respeitar seus limites e ajudar você a evoluir com segurança, confiança e constância.</p>
             </article>
           </div>
-        </section>
-        <section class="ending">
-          <span class="overline">ANA LAURA PIZZO</span>
-          <h2>O treino certo é aquele que <em>acompanha sua vida.</em></h2>
-          <a class="button gold" href="#planos">Conheça as consultorias ↗</a>
+        <a class="back" href="#momento">← Voltar</a>
         </section>
       </main>
       <footer>
@@ -549,17 +570,33 @@ footer b {
         ><span>© 2026</span>
       </footer>
     </div>
-    <script type="module">document.getElementById('quiz')?.addEventListener('submit', e => {
-  e.preventDefault();
-  const n = document.getElementById('nome');
-  const o = document.getElementById('objetivo');
-  if (!n.value.trim() || !o.value) return;
-  document.getElementById('feedback').textContent =
-    'Obrigada, ' +
-    n.value.trim().split(' ')[0] +
-    '! Conheça as modalidades abaixo.';
-  document.getElementById('planos').scrollIntoView({ behavior: 'smooth' });
+    <script type="module">const steps = ['qualificacao','objetivo','momento','planos'];
+const nameField = document.querySelector('#nome');
+function renderStep() {
+  const i = steps.indexOf(location.hash.slice(1));
+  document.querySelectorAll('[data-screen]').forEach(el => {
+    el.hidden = Number(el.dataset.screen) !== i;
+  });
+  if (i === 3) {
+    const first = nameField.value.trim().split(/\s+/)[0];
+    document.querySelector('#welcome').textContent = first ? first + ', conheça as formas de acompanhamento.' : 'Formas de acompanhamento';
+  }
+  if (i >= 0) {
+    window.scrollTo({top:0,behavior:'instant'});
+    document.querySelector('[data-screen="'+i+'"] h2').focus({preventScroll:true});
+  } else if (location.hash) {
+    document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
+  }
+}
+document.querySelector('#quiz').addEventListener('submit',event=>{
+  event.preventDefault();
+  if(nameField.value.trim()) location.hash='objetivo';
 });
-</script>
+document.querySelectorAll('[data-next]').forEach(btn=>btn.addEventListener('click',()=>{
+  btn.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  location.hash=btn.dataset.next;
+}));
+window.addEventListener('hashchange',renderStep);
+renderStep();</script>
   </body>
 </html>
