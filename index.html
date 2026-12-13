@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ana Laura Pizzo | Personal Trainer</title>
+    <style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+html{line-height:1.5;-webkit-text-size-adjust:100%}p,h3{margin:0}button,input,select{font:inherit;color:inherit;border:0;padding:0}button{cursor:pointer}img{display:block;max-width:100%;height:auto}
+:root {
+  --ink: #272523;
+  --cream: #f7f3ed;
+  --champ: #b99b78;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+header {
+  height: 88px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fffbf7;
+}
+header nav {
+  display: flex;
+  gap: 30px;
+  font-size: 13px;
+}
+.logo {
+  font:
+    34px 'Playfair Display',
+    serif;
+  color: #ad8d66;
+  letter-spacing: -0.1em;
+}
+.logo small {
+  font:
+    10px 'DM Sans',
+    sans-serif;
+  letter-spacing: 0.17em;
+  color: #423b34;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 17px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 54% 46%;
+  min-height: 670px;
+  background: #efe7dd;
+}
+.hero-text {
+  padding: 110px 7% 80px 12%;
+}
+.overline {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.21em;
+  color: #a0825f;
+}
+h1,
+h2,
+h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+}
+h1 {
+  font-size: clamp(40px, 4.5vw, 70px);
+  line-height: 1.17;
+  letter-spacing: -0.04em;
+  margin: 35px 0;
+}
+h2 {
+  font-size: clamp(36px, 4vw, 55px);
+  line-height: 1.22;
+  letter-spacing: -0.03em;
+  margin: 25px 0;
+}
+em {
+  color: #ab8861;
+  font-weight: 400;
+}
+.hero-text p,
+.about p,
+.qualification p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #706860;
+  max-width: 550px;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: #292725;
+  color: #fff;
+  padding: 17px 24px;
+  font-weight: 700;
+  font-size: 13px;
+  border: 0;
+  cursor: pointer;
+  min-height: 53px;
+}
+.hero .button {
+  margin-top: 26px;
+}
+.gold {
+  background: #d6b78e;
+  color: #292725;
+}
+.outline {
+  background: transparent;
+  color: #292725;
+  border: 1px solid #aa8b6c;
+}
+.portrait {
+  background: linear-gradient(180deg, #29313c, #131920);
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.2), transparent), url('./resources/foto-ana.jpg');
+  background-size: cover;
+  background-position: center 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 550px;
+}
+.portrait span {
+  display: none;
+  color: #d5c2ab;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  text-align: center;
+  line-height: 2;
+}
+.about {
+  text-align: center;
+  background: #fffbf7;
+  padding: 105px 9%;
+}
+.about p {
+  margin: 0 auto;
+  max-width: 800px;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 36px;
+}
+.tags span {
+  border: 1px solid #d9c9b7;
+  padding: 12px 17px;
+  font-size: 12px;
+}
+.qualification {
+  background: #292725;
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  padding: 90px 9%;
+}
+.qualification p {
+  color: #d5cdc5;
+}
+.qualification form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.qualification label {
+  font-size: 13px;
+}
+.qualification input,
+.qualification select {
+  padding: 16px;
+  border: 0;
+  background: #fffaf5;
+  font:
+    15px 'DM Sans',
+    sans-serif;
+}
+.qualification input, .qualification select, .qualification option {
+  color-scheme: light;
+  color: #292725;
+  -webkit-text-fill-color: #292725;
+  background-color: #fffaf5;
+  caret-color: #292725;
+  font-size: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+.qualification input::placeholder {
+  color: #675e56;
+  -webkit-text-fill-color: #675e56;
+  opacity: 1;
+}
+.qualification select { appearance: auto; }
+.qualification button {
+  margin-top: 8px;
+}
+.plans {
+  text-align: center;
+  padding: 105px 6%;
+}
+.subtitle {
+  color: #756b62;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1350px;
+  margin: 55px auto 0;
+  text-align: left;
+}
+.card {
+  background: #fffaf5;
+  border: 1px solid #e4d7c8;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  min-height: 550px;
+}
+.card.presencial { grid-column: 1 / -1; min-height: 0; }
+@media (min-width: 960px) {
+  .presencial ul { columns: 2; column-gap: 40px; }
+  .presencial li { break-inside: avoid; }
+}
+.card.highlight {
+  background: #eee1d2;
+  border-color: #c9ac89;
+}
+.number {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: #997b58;
+  font-weight: 700;
+}
+.card h3 {
+  font-size: 32px;
+  margin: 26px 0 10px;
+}
+.card > p {
+  color: #6d655d;
+  line-height: 1.75;
+  font-size: 13px;
+}
+.card strong {
+  font-size: 29px;
+  padding: 20px 0;
+  border-bottom: 1px solid #ddcfbf;
+}
+.card strong small {
+  font-size: 13px;
+  font-weight: 400;
+}
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.card li {
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 7px 0;
+}
+.card li:before {
+  content: '✓';
+  color: #a68865;
+  margin-right: 10px;
+}
+.card .fine {
+  font-size: 11px;
+  margin-top: 0;
+}
+.card .button {
+  margin-top: auto;
+}
+.ending {
+  background: #292725;
+  color: #fff;
+  text-align: center;
+  padding: 95px 10%;
+}
+.ending h2 {
+  max-width: 750px;
+  margin: 25px auto;
+}
+.ending .button {
+  margin-top: 18px;
+}
+footer {
+  background: #161514;
+  color: #cbbbaa;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 7%;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+footer b {
+  font:
+    32px 'Playfair Display',
+    serif;
+  color: #c8a67f;
+}
+@media (max-width: 850px) {
+  header {
+    height: 75px;
+    padding: 0 5%;
+  }
+  header nav {
+    display: none;
+  }
+  .logo small {
+    font-size: 8px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-text {
+    padding: 70px 7%;
+  }
+  .portrait {
+    min-height: 520px;
+  }
+  .about,
+  .plans {
+    padding: 75px 6%;
+  }
+  .qualification {
+    grid-template-columns: 1fr;
+    padding: 75px 7%;
+    gap: 30px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    min-height: 0;
+  }
+  .card .button {
+    margin-top: 25px;
+  }
+  footer {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+@media (max-width: 450px) {
+  .logo small {
+    max-width: 135px;
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+  .portrait {
+    min-height: 450px;
+  }
+}
+</style>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <a class="logo" href="#inicio"
+          ><img src="./resources/logo-alp.png" alt="Ana Laura Pizzo — Personal Trainer" style="width:155px;max-height:65px;object-fit:contain" /></a
+        >
+        <nav><a href="#sobre">Sobre</a><a href="#planos">Consultorias</a></nav>
+      </header>
+      <main>
+        <section id="inicio" class="hero">
+          <div class="hero-text">
+            <span class="overline"
+              >PERSONAL TRAINER · TREINAMENTO FEMININO</span
+            >
+            <h1>
+              Seu corpo muda.<br />Seus objetivos evoluem.<br /><em
+                >Seu treino acompanha você.</em
+              >
+            </h1>
+            <p>
+              Treinamento feminino para todas as fases da sua vida. Um
+              planejamento que respeita seu corpo, seus objetivos e o momento
+              que você está vivendo.
+            </p>
+            <a class="button" href="#qualificacao"
+              >Descubra como posso te ajudar ↗</a
+            >
+          </div>
+          <div class="portrait">
+            <span>ANA LAURA PIZZO<br />FOTOGRAFIA OFICIAL</span>
+          </div>
+        </section>
+        <section class="about" id="sobre">
+          <span class="overline">MOVIMENTO COM PROPÓSITO</span>
+          <h2>
+            Não existe um único jeito de ser mulher.<br /><em
+              >Nem um único jeito de treinar.</em
+            >
+          </h2>
+          <p>
+            Sou Ana Laura Pizzo, Personal Trainer especialista em treinamento
+            feminino. Acompanho mulheres em todas as fases da vida, seja por
+            saúde, estética, força, funcionalidade, pré-concepção, gestação ou
+            pós-parto. Cada planejamento considera sua rotina e suas
+            necessidades.
+          </p>
+          <div class="tags">
+            <span>Saúde</span><span>Estética</span><span>Força</span
+            ><span>Funcionalidade</span><span>Pré-concepção</span
+            ><span>Gestação</span><span>Pós-parto</span>
+          </div>
+        </section>
+        <section id="qualificacao" class="qualification">
+          <div>
+            <span class="overline">SEU PRÓXIMO PASSO</span>
+            <h2>
+              Vamos encontrar o acompanhamento <em>ideal para seu momento?</em>
+            </h2>
+            <p>Responda duas perguntas e conheça as opções disponíveis.</p>
+          </div>
+          <form id="quiz">
+            <label for="nome">Como podemos te chamar?</label
+            ><input
+              id="nome"
+              required
+              maxlength="60"
+              placeholder="Seu primeiro nome"
+            /><label for="objetivo">Qual é seu principal objetivo?</label
+            ><select id="objetivo" required>
+              <option value="">Selecione uma opção</option>
+              <option>Saúde e qualidade de vida</option>
+              <option>Estética e composição corporal</option>
+              <option>Força e funcionalidade</option>
+              <option>Pré-concepção</option>
+              <option>Gestação</option>
+              <option>Pós-parto</option></select
+            ><button type="submit" class="button gold">
+              Conhecer meus planos ↗
+            </button>
+            <p id="feedback" aria-live="polite"></p>
+          </form>
+        </section>
+        <section id="planos" class="plans">
+          <span class="overline">FORMAS DE ACOMPANHAMENTO</span>
+          <h2>Um plano para o <em>seu momento.</em></h2>
+          <p class="subtitle">Da autonomia à orientação individualizada.</p>
+          <div class="cards">
+            <article class="card">
+              <span class="number">01 / TREINAMENTO ONLINE</span>
+              <h3>ALP Essencial</h3>
+              <p>
+                Treinamento online estruturado para mulheres que buscam
+                orientação e autonomia.
+              </p>
+              <strong>R$ 69,90 <small>/mês</small></strong>
+              <ul>
+                <li>Acesso ao aplicativo</li>
+                <li>Programas por objetivo e nível</li>
+                <li>Orientações de execução</li>
+                <li>Atualizações previstas</li>
+              </ul>
+              <p class="fine">
+                Não inclui avaliação presencial, acompanhamento mensal
+                individual ou suporte contínuo pelo WhatsApp.
+              </p>
+              <a
+                href="https://pages.mfitpersonal.com.br/p/21jm"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button outline"
+                >Conhecer Essencial ↗</a
+              >
+            </article>
+            <article class="card highlight">
+              <span class="number">02 / CONSULTORIA INDIVIDUALIZADA</span>
+              <h3>ALP Premium</h3>
+              <p>
+                Consultoria individualizada para mulheres que desejam
+                acompanhamento e evolução planejada.
+              </p>
+              <strong>R$ 179,00 <small>/mês</small></strong>
+              <ul>
+                <li>Avaliação física presencial</li>
+                <li>Alinhamento de estratégias</li>
+                <li>Treinamento personalizado</li>
+                <li>Ajustes mensais e check-in mensal</li>
+                <li>Suporte por WhatsApp e aplicativo</li>
+              </ul>
+              <a
+                href="https://pages.mfitpersonal.com.br/p/1sfj"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button"
+                >Conhecer Premium ↗</a
+              >
+            </article>
+            <article class="card presencial">
+              <span class="number">03 / AULAS PRESENCIAIS</span>
+              <h3>Personal Trainer Presencial</h3>
+              <p>Um treino pensado para você, com acompanhamento de perto em cada etapa da sua evolução.</p>
+              <ul>
+                <li>Avaliação física e funcional.</li>
+                <li>Planejamento de treino totalmente individualizado.</li>
+                <li>Acompanhamento presencial durante as sessões.</li>
+                <li>Orientação e correção da execução dos exercícios.</li>
+                <li>Controle de intensidade, cargas e progressão.</li>
+                <li>Adaptação dos exercícios às suas necessidades e limitações.</li>
+                <li>Acompanhamento contínuo dos resultados.</li>
+              </ul>
+              <p>Mais do que realizar exercícios, você terá alguém ao seu lado para te orientar, respeitar seus limites e ajudar você a evoluir com segurança, confiança e constância.</p>
+            </article>
+          </div>
+        </section>
+        <section class="ending">
+          <span class="overline">ANA LAURA PIZZO</span>
+          <h2>O treino certo é aquele que <em>acompanha sua vida.</em></h2>
+          <a class="button gold" href="#planos">Conheça as consultorias ↗</a>
+        </section>
+      </main>
+      <footer>
+        <b>ALP</b><span>ANA LAURA PIZZO · PERSONAL TRAINER</span
+        ><span>© 2026</span>
+      </footer>
+    </div>
+    <script type="module">document.getElementById('quiz')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const n = document.getElementById('nome');
+  const o = document.getElementById('objetivo');
+  if (!n.value.trim() || !o.value) return;
+  document.getElementById('feedback').textContent =
+    'Obrigada, ' +
+    n.value.trim().split(' ')[0] +
+    '! Conheça as modalidades abaixo.';
+  document.getElementById('planos').scrollIntoView({ behavior: 'smooth' });
+});
+</script>
+  </body>
+</html>
