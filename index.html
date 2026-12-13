@@ -378,6 +378,17 @@ footer b {
 }
 </style>
     <style>
+      @media (min-width: 1024px) {
+        .plans .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+        .plans .card { padding: clamp(22px, 2.2vw, 35px); }
+        .plans .card.presencial { grid-column: auto; }
+        .plans .presencial ul { columns: 1; margin: 12px 0; }
+        .plans .presencial li { padding: 5px 0; }
+        .plans .presencial p:last-child { margin-top: auto; }
+        .plans .card h3 { font-size: clamp(26px, 2.15vw, 32px); }
+        .plans .card.highlight .button { border-color: transparent; }
+        .plans .card .button { text-align: center; padding-inline: 12px; border-width: 1px; border-style: solid; }
+      }
       .about .bio-copy { max-width: 700px; margin: 32px auto; text-align: left; }
       .about .bio-copy p { color: #504940; line-height: 1.75; }
       .about .bio-copy p + p { margin-top: 1em; }
