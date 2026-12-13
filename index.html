@@ -11,7 +11,7 @@ html{line-height:1.5;-webkit-text-size-adjust:100%}p,h3{margin:0}button,input,se
 :root {
   --ink: #38232c;
   --cream: #fff6f5;
-  --champ: #ffc3c0;
+  --champ: #FFE0DE;
 }
 * {
   box-sizing: border-box;
@@ -63,7 +63,7 @@ header nav {
   display: grid;
   grid-template-columns: 54% 46%;
   min-height: 670px;
-  background: #FFC3C0;
+  background: #FFE0DE;
 }
 .hero-text {
   padding: 110px 7% 80px 12%;
@@ -108,8 +108,8 @@ em {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  background: #42202e;
-  color: #fff;
+  background: #FFC3C0;
+  color: #38232c;
   padding: 17px 24px;
   font-weight: 700;
   font-size: 13px;
@@ -121,12 +121,12 @@ em {
   margin-top: 26px;
 }
 .gold {
-  background: #FFC3C0;
-  color: #42202e;
+  background: #FFE0DE;
+  color: #38232c;
 }
 .outline {
   background: transparent;
-  color: #42202e;
+  color: #38232c;
   border: 1px solid #954657;
 }
 .portrait {
@@ -169,15 +169,15 @@ em {
   font-size: 12px;
 }
 .qualification {
-  background: #42202e;
-  color: white;
+  background: #FFC3C0;
+  color: #38232c;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 75px;
   padding: 90px 9%;
 }
 .qualification p {
-  color: #ffe4e3;
+  color: #38232c;
 }
 .qualification form {
   display: flex;
@@ -198,10 +198,10 @@ em {
 }
 .qualification input, .qualification select, .qualification option {
   color-scheme: light;
-  color: #42202e;
-  -webkit-text-fill-color: #42202e;
+  color: #38232c;
+  -webkit-text-fill-color: #38232c;
   background-color: #fffafa;
-  caret-color: #42202e;
+  caret-color: #38232c;
   font-size: 16px;
   min-width: 0;
   max-width: 100%;
@@ -294,8 +294,8 @@ em {
   margin-top: auto;
 }
 .ending {
-  background: #42202e;
-  color: #fff;
+  background: #FFC3C0;
+  color: #38232c;
   text-align: center;
   padding: 95px 10%;
 }
@@ -307,8 +307,8 @@ em {
   margin-top: 18px;
 }
 footer {
-  background: #301621;
-  color: #ffe0de;
+  background: #FFC3C0;
+  color: #38232c;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -320,7 +320,7 @@ footer b {
   font:
     32px 'Playfair Display',
     serif;
-  color: #ffc3c0;
+  color: #38232c;
 }
 @media (max-width: 850px) {
   header {
@@ -399,7 +399,7 @@ footer b {
     <style>
       [hidden]{display:none!important}
       .hero .hero-text{align-self:center}
-      .ending p{line-height:1.65;color:#ffe0de;margin:0 auto 12px}
+      .ending p{line-height:1.65;color: #38232c;margin:0 auto 12px}
       .ending .button{max-width:100%;text-align:center}
       .step{min-height:70vh;padding:clamp(36px,7vw,88px) 6%;background:#fff6f5}
       .step>div{max-width:600px;margin:auto}
@@ -407,8 +407,8 @@ footer b {
       .step h2:focus,.plans h2:focus{outline:none}
       .step .overline{color:#823549}
       .step form,.options{display:grid;gap:12px}
-      .step input,.options button{font:inherit;font-size:16px;padding:16px;border:1px solid #cf8c98;background:#fffafa;color:#42202e;text-align:left;width:100%;min-width:0;border-radius:6px}
-      .step input{caret-color:#42202e;-webkit-text-fill-color:#42202e}
+      .step input,.options button{font:inherit;font-size:16px;padding:16px;border:1px solid #cf8c98;background:#fffafa;color:#38232c;text-align:left;width:100%;min-width:0;border-radius:6px}
+      .step input{caret-color:#38232c;-webkit-text-fill-color:#38232c}
       .options button{cursor:pointer;display:flex;justify-content:space-between;gap:12px}
       .options button:after{content:'→'}
       .options button:hover,.options button[aria-pressed=true]{background:#ffe0de;border-color:#81384a}
@@ -417,11 +417,13 @@ footer b {
       .plans .overline{text-transform:uppercase}
     </style>
     <style>
-      header { background:#42202e; }
-      header .logo img,footer img {display:block;filter:grayscale(1) brightness(1.4)}
+      header { background:#FFC3C0; }
+      header .logo img,footer img {display:block;filter:brightness(0) opacity(.82)}
       .plan-logo {display:block;margin:0 0 10px;filter:brightness(0) saturate(100%) invert(15%) sepia(24%) saturate(1304%) hue-rotate(285deg) brightness(93%);}
-      .ending .overline {color:#FFC3C0}
-      .options button:hover,.options button[aria-pressed=true]{background:#FFC3C0}
+      .ending .overline {color:#723044}
+      .ending .button {border:1px solid #985561}
+      .plans .card.highlight .button {border-color:#985561}
+      .options button:hover,.options button[aria-pressed=true]{background:#FFE0DE}
       .step input:focus-visible,.options button:focus-visible {outline:3px solid #84364b;outline-offset:3px}
       footer {gap:15px;flex-wrap:wrap}
       @media(max-width:600px){footer{flex-direction:column;text-align:center}}
