@@ -428,7 +428,12 @@ footer b {
       footer {gap:15px;flex-wrap:wrap}
       @media(max-width:600px){footer{flex-direction:column;text-align:center}}
     </style>
-  </head>
+  <style>
+.button, .ending .button, .plans .card .button, .step .button {border-radius:999px !important; gap:12px;}
+.options button {border-radius:18px !important;}
+.button:focus-visible,.options button:focus-visible {outline:3px solid #795064;outline-offset:3px;}
+</style>
+</head>
   <body>
     <div id="app">
       <header>
