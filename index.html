@@ -377,6 +377,14 @@ footer b {
   }
 }
 </style>
+    <style>
+      .about .bio-copy { max-width: 700px; margin: 32px auto; text-align: left; }
+      .about .bio-copy p { color: #504940; line-height: 1.75; }
+      .about .bio-copy p + p { margin-top: 1em; }
+      .about .bio-lead, .about .bio-end { max-width: 680px; text-wrap: balance; font: italic clamp(19px, 2vw, 24px)/1.5 'Playfair Display', serif; }
+      .about .bio-end { border-top: 1px solid #ddcfbf; padding-top: 26px; font-size: clamp(18px, 1.6vw, 21px); }
+      .about em { color: #805e3d; }
+    </style>
   </head>
   <body>
     <div id="app">
@@ -412,18 +420,16 @@ footer b {
         </section>
         <section class="about" id="sobre">
           <span class="overline">MOVIMENTO COM PROPÓSITO</span>
-          <h2>
-            Não existe um único jeito de ser mulher.<br /><em
-              >Nem um único jeito de treinar.</em
-            >
-          </h2>
-          <p>
-            Sou Ana Laura Pizzo, Personal Trainer especialista em treinamento
-            feminino. Acompanho mulheres em todas as fases da vida, seja por
-            saúde, estética, força, funcionalidade, pré-concepção, gestação ou
-            pós-parto. Cada planejamento considera sua rotina e suas
-            necessidades.
-          </p>
+          <h2>Prazer, sou Ana Laura Pizzo!</h2>
+          <p class="bio-lead"><em>Especialista em treinamento feminino e apaixonada por transformar vidas através do movimento.</em></p>
+          <div class="bio-copy">
+            <p>Atuo há mais de 10 anos na área, ajudando mulheres a conquistarem seus objetivos, superarem períodos de estagnação e se reencontrarem através do exercício físico.</p>
+            <p>Sou Personal Trainer, pós-graduada em Hormonização, Nutrição e Treinamento Feminino, com formação especializada em treinamento para gestantes e pós-parto pelo PGPP — Personal Gestante e Pós-Parto — e também estudante de Nutrição.</p>
+            <p>Amo esse universo que conecta movimento, saúde e qualidade de vida. Acredito que cada mulher é única e que o treinamento precisa respeitar sua individualidade, sua rotina e as diferentes fases da sua vida.</p>
+            <p>Seja para melhorar a estética, desenvolver força, conquistar mais saúde, recuperar a funcionalidade, preparar o corpo para uma gestação ou vivenciar o pós-parto, estou aqui para te ajudar.</p>
+            <p>Ao longo da minha trajetória, já ajudei inúmeras mulheres a superarem barreiras, recuperarem a confiança e redescobrirem o prazer de cuidar de si mesmas.</p>
+          </div>
+          <p class="bio-end"><em>Meu propósito vai além de transformar corpos. Quero ajudar você a construir uma relação mais saudável com o movimento, reconhecer sua força e conquistar sua melhor versão em cada fase da vida.</em></p>
           <div class="tags">
             <span>Saúde</span><span>Estética</span><span>Força</span
             ><span>Funcionalidade</span><span>Pré-concepção</span
